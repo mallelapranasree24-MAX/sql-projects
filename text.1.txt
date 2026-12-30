@@ -1,0 +1,14 @@
+CREATE TABLE Address (
+    house_no INT,
+    house_name VARCHAR(100),
+    pin_code INT
+);
+INSERT INTO Address VALUES
+(101, 'Lakshmi Nilayam', 517583),
+(102, 'Sai Residency', 517584),
+(103, 'Rama Nivas', 517585),
+(104, 'Krishna House', 517586);
+SELECT * FROM Address;
+
+
+

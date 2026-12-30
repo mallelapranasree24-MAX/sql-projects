@@ -1,0 +1,16 @@
+CREATE DATABASE collegeDB;
+ Use collegeDB;
+ CREATE TABLE Student(
+ student_id INT,
+ name VARCHAR(50),
+ age INT,
+ marks DECIMAL(5,2)
+ );
+    INSERT INTO Student 
+    VALUES
+  (101,'Rahul',21,85),
+  (102,'Priya',22,90),
+  (103,'Kiran',20,78),
+  (104,'Sneha',21,95);
+   SELECT * FROM Student;
+  
